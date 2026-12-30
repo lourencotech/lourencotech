@@ -54,13 +54,3 @@ Linguagens que tenho interesse em estudar
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" title="JavaScript" />
 </p>
 
-Projetos de estudo
-
-Número Secreto
-
-Projeto de estudo vinculado a um curso da Alura, com arquivos em HTML, CSS e JavaScript.
-
-<a href="https://github.com/lourencotech/numero-secreto">
-  <img src="https://img.shields.io/badge/Explorar%20o%20projeto-0891B2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Acessar o repositório Número Secreto" />
-</a>
-
